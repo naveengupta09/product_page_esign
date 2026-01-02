@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="product">
+            <div class="gallery">
+                <div class="image-container">
+                    <img id="product-img" src="image/image1.png" alt="Product Image">
+                </div>
+                <div class="controls">
+                    <span class="btn active" data-index="0"></span>
+                    <span class="btn" data-index="1"></span>
+                    <span class="btn" data-index="2"></span>
+                </div>
+            </div>
+            <div class="details">
+                <h1>Casual T-Shirt</h1>
+                <div class="price-container">
+                    <h2>$15.00</h2>
+                    <h3>30% OFF</h3>
+                </div>
+                <p>Wrangler is an American manufacturer of jeans and other clothing items, particularly workwear. This premium casual t-shirt combines comfort with style, perfect for everyday wear.</p>
+                
+                <form onsubmit="return false;">
+                    <div class="size-select">
+                        <p>Size</p>
+                        <div class="options-group">
+                            <label>
+                                <input type="radio" name="size" id="small">
+                                <span>S</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="size" id="medium" checked>
+                                <span>M</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="size" id="large">
+                                <span>L</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="size" id="x-large">
+                                <span>XL</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="size" id="xx-large">
+                                <span>XXL</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="color-select">
+                        <p>Color</p>
+                        <div class="options-group">
+                            <label>
+                                <input type="radio" name="color" id="red" checked>
+                                <span class="color-1"></span>
+                            </label>
+                            <label>
+                                <input type="radio" name="color" id="green">
+                                <span class="color-2"></span>
+                            </label>
+                            <label>
+                                <input type="radio" name="color" id="blue">
+                                <span class="color-3"></span>
+                            </label>
+                            <label>
+                                <input type="radio" name="color" id="pink">
+                                <span class="color-4"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="quantity-select">
+                        <p>Quantity</p>
+                        <input type="number" value="1" min="1" max="10">
+                    </div>
+
+                    <button type="button">Add to Cart</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="App.js"></script>
+</body>
+</html>
